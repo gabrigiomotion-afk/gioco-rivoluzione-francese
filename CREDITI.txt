@@ -1,0 +1,42 @@
+1789 - Passeggiata nella Rivoluzione francese
+
+Immagini storiche (Wikimedia Commons, pubblico dominio o CC0):
+- Duplessis, Joseph-Siffrein. Louis XVI, roi de France (1754-1793).jpg | Joseph-Siffred Duplessis | Public domain
+- Serment du Jeu de Paume - Jacques-Louis David.jpg | Jacques-Louis David | Public domain
+- Necker, Jacques - Duplessis.jpg | After Joseph-Siffred Duplessis | Public domain
+- Motion faite au Palais Royal par Camille Desmoulins le 12 juillet 1789.jpg | Berthault | Public domain
+- Jean-Baptiste Lallemand - Pillage des armes aux Invalides, le matin du 14 juillet 1789.jpg | Jean-Baptiste Lallemand | Public domain
+- Lettre de cachet (1703).jpg | Tangopaso | Public domain
+- Prise de la Bastille clean.jpg | Jean-Pierre Houël | Public domain
+- Lallemand - Arrestation du gouverneur de la Bastille - 1790.jpg | Jean-Baptiste Lallemand | Public domain
+- Gilbert du Motier Marquis de Lafayette - high res.jpg | Joseph-Désiré Court | Public domain
+- The Bastille in the first days of its demolition, by Hubert Robert.jpg |  | Public domain
+- Galerie Historique ou Tableaux des évènements de la Révolution française (1795-1799). Insurrection paysanne, émigration des Princes et des Courtisans de leurs Châteaux de Campagne brulés en août 1789.png | Maillart, Philippe Joseph (Bruxelles, 1764 - Ixelles, 23–04–1856), graveur | CC0
+- Assemblée nationale - abandon de tous les privilèges à Versailles, séance de la nuit du 4 au 5 août 1789.jpg | Charles Monnet / Isidore Helman (graveur) | Public domain
+- Declaration of the Rights of Man and of the Citizen in 1789.jpg |  | Public domain
+- Serment de Louis XVI sur la constitution, septembre 1791, ND732.jpg | Dupré, Augustin (Saint-Etienne, 06–10–1748 - Armentières, 30–01–1833), graveur en médaille | CC0
+- Arrest of Louis XVI and his Family, Varennes, 1791.jpg | Thomas Falcon Marshall | Public domain
+- Retour Varennes 1791.jpg | Unknown authorUnknown author | Public domain
+- Jacques Bertaux - Prise du palais des Tuileries - 1793.jpg | Jacques Bertaux | Public domain
+- Valmy Battle painting.jpg | Horace Vernet | Public domain
+- Louis XVI en costume de sacre - Joseph-Siffred Duplessis.jpg |  | Public domain
+- Exécution de Louis Capet XVI.me du nom, le 21 janvier 1793.jpg | Unknown authorUnknown author | Public domain
+- Marie-Antoinette conduite à l'échafaud en charrette, le 16 octobre 1793. Paris Musées 20231024192528 (2 of 2).jpg | Anonyme, photographe | CC0
+- Robespierre.jpg | Unidentified painter | CC0
+- Jean-Joseph-François Tassaert - La Nuit du 9 au 10 thermidor an II, Arrestation de Robespierre.jpg | After Fulchran-Jean Harriet | Public domain
+- Bouchot - Le general Bonaparte au Conseil des Cinq-Cents.jpg | François Bouchot | Public domain
+- Troisordres.jpg | M. P. | Public domain
+- Ouverture des États généraux à Versailles le 5 mai 1789.jpg | Patas, Charles-Emmanuel, Graveur | CC0
+- Un des cachots de la Bastille fait sur les lieux lors de la prise de cette affreuse prison - dessin - non identifié - btv1b84107408.jpg |  | Public domain
+- Le Roi sortant de l'Hôtel de Ville montre au peuple la cocarde nationale - estampe - L. Berthet - btv1b6942975d.jpg | Berthet, Louis-Sébastien (1750-1812). Graveur | Public domain
+- Procès de Louis XVI à l'Assemblée de la Convention Nationale, salle du Manège du palais des Tuileries, 11 décembre 1792. G.28650.jpg | Anonyme, graveur | CC0
+- Charles-Louis Muller-Victimes de la terreur.jpg | Charles Louis Müller | Public domain
+
+Texture, cieli e oggetti 3D: Poly Haven (polyhaven.com), CC0
+Personaggi e animazioni: Adobe Mixamo, rielaborati
+Modelli Sketchfab (CC BY 4.0, adattati): «British Solider 3D Model *Rigged*» – ThrillDaWill, da un modello di juanca5195; «1710’s Men’s Dress» – klosterliv; «A Fashionable Waistcoat» – Blamyris “W0rldbuilder” Cardona; «Medieval Peasant Female Outfit» (due versioni) – Red_Ilya; «Medieval Peasant Head Wrap» – Heledahn; «Free to use – Low poly Horse» – chi3dmodel; «Guillotine of the French Revolution» – CGbang; «18th Century Musket Replica» – UofA-CDH; «Bread in Basket» – topfrank2013; «Royal Carriage» – akiprensky
+Passi: Kenney (kenney.nl), CC0
+Vento e tamburi: OpenGameArt.org, CC0
+Voce del banditore: elevenlabs.io
+Caratteri: IM Fell English SC, EB Garamond (SIL Open Font License)
+Motore grafico: three.js (MIT)
