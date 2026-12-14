@@ -1,0 +1,6 @@
+// Qui si cambiano i nomi dei titoli di coda: un nome per riga, tra i due segni ` (non cancellarli).
+var NOMI = `
+Gabriele Alò
+Christian Mancino
+Giorgio Koutzampasopoulos
+`;
